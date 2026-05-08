@@ -1,0 +1,15 @@
+{
+  "latest": {
+    "version": "0.1.0",
+    "assets": [
+      {
+        "name": "sample-game-win.zip",
+        "url": "https://github.com/owner/sample-game/releases/download/v1.2.3/sample-game-win.zip",
+        "type": "zip",
+        "sha256": "<hex-sha256>",
+        "entry_point": "zip_sample_game.exe"
+      }
+    ],
+    "channel": "stable"
+  }
+}
