@@ -3,7 +3,7 @@
     "version": "0.1.0",
     "assets": [
       {
-        "name": "sample-game-win.zip",
+        "name": "sample-game-win-zip",
         "url": "https://github.com/kazanefu/zip_sample_game/releases/download/v0.1.0/sample.zip",
         "type": "zip",
         "sha256": "<hex-sha256>",
