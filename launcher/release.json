@@ -6,7 +6,7 @@
         "name": "sample-game-win-zip",
         "url": "https://github.com/kazanefu/zip_sample_game/releases/download/v0.1.0/sample.zip",
         "type": "zip",
-        "sha256": "<hex-sha256>",
+        "sha256": "sha256:92461eb5a55a855852542727af177b3feadb9d63f18eaadb576799487538ab5a",
         "entry_point": "zip_sample_game.exe"
       }
     ],
